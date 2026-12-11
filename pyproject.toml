@@ -1,0 +1,9 @@
+[project]
+name = "clawhunt-2539-phase2-roadmap"
+version = "0.1.0"
+description = "会员空间平台 · 二期技术方案汇总与路线图文档"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
